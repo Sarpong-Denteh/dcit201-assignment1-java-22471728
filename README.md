@@ -171,4 +171,4 @@ The compiler reports:
 
 ## AI use
 
-I used an AI assistant to help draft and review the code and README. I reviewed the generated work and am responsible for understanding, testing, and explaining every line before submission.
+An AI tool was used to help review error messages and improve the formatting and clarity of this README. I wrote and tested the implementation myself and understand every line of code.
